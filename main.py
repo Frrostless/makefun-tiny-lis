@@ -2,5 +2,5 @@ import os, bisect;p=os.environ.get('MAKEFUN_INPUT_DIR','/input')+'/';j,=os.listd
 for _ in range(next(n)):
  t=[]
  for c in(next(n)for _ in range(next(n))):
-  u=bisect.bisect_left(t,c);t[u:u+1]=c,
+  y=bisect.bisect_left(t,c);t[y:y+1]=c,
  print(len(t), file=x)
