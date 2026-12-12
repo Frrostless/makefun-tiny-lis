@@ -1,6 +1,6 @@
-import os, bisect;d=os.environ.get('MAKEFUN_INPUT_DIR','/input')+'/';g,=os.listdir(d);a=map(int, open(d+g).read().split());p=open(os.environ.get('MAKEFUN_OUTPUT_DIR','/output')+'/'+g[:-2]+'out','w')
-for _ in range(next(a)):
- t=[]
- for x in(next(a)for _ in range(next(a))):
-  k=bisect.bisect_left(t,x);t[k:k+1]=x,
- print(len(t), file=p)
+import os, bisect;f=os.environ.get('MAKEFUN_INPUT_DIR','/input')+'/';o,=os.listdir(f);p=map(int, open(f+o).read().split());t=open(os.environ.get('MAKEFUN_OUTPUT_DIR','/output')+'/'+o[:-2]+'out','w')
+for _ in range(next(p)):
+ j=[]
+ for n in(next(p)for _ in range(next(p))):
+  u=bisect.bisect_left(j,n);j[u:u+1]=n,
+ print(len(j), file=t)
